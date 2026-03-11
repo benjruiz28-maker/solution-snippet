@@ -1,0 +1,29 @@
+.bg-color1{
+    background-color: rgb(255, 15, 15);
+    height: 25vh;
+}
+
+.bg-color2{
+    background-color: rgb(0, 68, 255);
+    height: 25vh;
+}
+
+.bg-color3{
+    background-color: rgb(225, 0, 255);
+    height: 25vh;
+}
+
+.bg-color4{
+    background-color: rgb(255, 238, 0);
+    height: 25vh;
+}
+
+.bg-color5{
+    background-color: rgb(0, 255, 34);
+    height: 100vh;
+}
+
+.bg-colorextra{
+    background-color: rgb(243, 209, 217);
+    height: 10vh;
+}
